@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://tuusuario.github.io/taller-conectado-tunombre/_ |
+| **Autor/a** | Mohammed Abdellaoui |
+| **Web publicada** | https://mohammedab01.github.io/digi-txirbil-mohammed/ |
 | **Mis tecnologías (Sprint 4)** | _..._ |
 
 ## La nube en mi vida (Sprint 0)
