@@ -3,33 +3,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taller conectado de Mohammed</title>
+  <title>TXIRBIL Taller Conectado</title>
   <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
-
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
   <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">TXIRBIL <span class="text-amber-400">Taller Conectado</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+    <div class="max-w-6xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="font-bold text-xl">
+        TXIRBIL <span class="text-amber-400">Taller Conectado</span>
+      </a>
+      <nav class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-200" aria-label="Menú principal">
+        <a href="index.html" class="text-amber-400 font-semibold" aria-current="page">Inicio</a>
+        <span class="text-slate-500">La nube</span>
+        <span class="text-slate-500">Partes</span>
+        <span class="text-slate-500">Máquina conectada</span>
+        <span class="text-slate-500">Tecnologías</span>
+        <span class="text-slate-500">Propuesta</span>
+      </nav>
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Mecanizado de precisión desde 1994</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido al taller conectado de TXIRBIL</h1>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a un taller de mecanizado:
-      partes de trabajo digitales, máquinas conectadas y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <main class="flex-1">
+    <section class="bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 py-10 md:py-16 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="uppercase tracking-widest text-sm font-bold text-amber-600">
+            Mecanizado de precisión · Bizkaia
+          </p>
+          <h1 class="text-4xl md:text-5xl font-bold mt-3 leading-tight">
+            Fabricamos precisión para mover industrias
+          </h1>
+          <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+            TXIRBIL Mecanizados S.L. es una empresa ficticia con 34 personas.
+            Fabricamos piezas a plano, como ejes, casquillos, bridas, piñones y soportes.
+          </p>
+        </div>
+
+        <figure class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
+          <svg viewBox="0 0 700 420" role="img" aria-label="Ilustración de un centro de mecanizado en el taller"
+               xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <rect width="700" height="420" fill="#dbe3ea"/>
+            <rect y="330" width="700" height="90" fill="#94a3b8"/>
+            <rect x="40" y="55" width="620" height="275" rx="8" fill="#475569"/>
+            <rect x="65" y="80" width="570" height="220" rx="4" fill="#cbd5e1"/>
+
+            <rect x="105" y="120" width="315" height="180" rx="12" fill="#1e293b"/>
+            <rect x="130" y="145" width="265" height="130" rx="5" fill="#334155"/>
+            <rect x="178" y="165" width="170" height="90" rx="45" fill="#0f172a"/>
+            <circle cx="263" cy="210" r="42" fill="#64748b"/>
+            <circle cx="263" cy="210" r="18" fill="#cbd5e1"/>
+
+            <rect x="458" y="120" width="145" height="180" rx="8" fill="#e2e8f0"/>
+            <rect x="475" y="145" width="110" height="70" rx="4" fill="#0f172a"/>
+            <circle cx="511" cy="180" r="9" fill="#22c55e"/>
+            <rect x="530" y="173" width="38" height="14" rx="3" fill="#94a3b8"/>
+            <rect x="475" y="235" width="110" height="45" rx="4" fill="#64748b"/>
+
+            <rect x="115" y="300" width="295" height="12" rx="3" fill="#f8fafc"/>
+            <rect x="260" y="280" width="6" height="20" fill="#fbbf24"/>
+
+            <circle cx="80" cy="95" r="24" fill="#f8fafc"/>
+            <path d="M68 95h24M80 83v24" stroke="#f59e0b" stroke-width="5"/>
+
+            <rect x="42" y="350" width="616" height="12" rx="6" fill="#64748b"/>
+            <text x="350" y="390" text-anchor="middle" fill="#334155"
+                  font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+              Centro de mecanizado CNC
+            </text>
+          </svg>
+          <figcaption class="px-4 py-3 text-sm text-slate-500 bg-white">
+            Ilustración propia de una zona de mecanizado CNC.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-3xl font-bold">Quiénes somos</h2>
+      <p class="mt-4 max-w-3xl text-lg text-slate-600 leading-relaxed">
+        Somos un taller especializado en mecanizado de precisión. Trabajamos a partir de planos
+        y adaptamos cada pieza a las medidas indicadas por el cliente. Combinamos tornos,
+        fresadoras y rectificadoras para fabricar componentes fiables.
+      </p>
+
+      <div class="mt-10 grid md:grid-cols-2 gap-6">
+        <article class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <h3 class="text-xl font-bold">Qué fabricamos</h3>
+          <p class="mt-3 text-slate-600">
+            Ejes, casquillos, bridas, piñones y soportes. También fabricamos otras piezas
+            a plano según las necesidades de cada pedido.
+          </p>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+          <h3 class="text-xl font-bold">Cómo trabajamos el mecanizado</h3>
+          <p class="mt-3 text-slate-600">
+            El mecanizado consiste en quitar material de una pieza con herramientas de corte
+            hasta conseguir la forma y las cotas del plano. En el taller usamos torneado,
+            fresado y rectificado.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bg-slate-900 text-white">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold">Sectores a los que damos servicio</h2>
+        <div class="mt-6 grid sm:grid-cols-3 gap-4">
+          <article class="bg-slate-800 border border-slate-700 rounded-xl p-5">
+            <p class="text-amber-400 text-2xl" aria-hidden="true">01</p>
+            <h3 class="mt-2 text-xl font-bold">Sector eólico</h3>
+            <p class="mt-2 text-slate-300">Piezas para equipos utilizados en energías renovables.</p>
+          </article>
+          <article class="bg-slate-800 border border-slate-700 rounded-xl p-5">
+            <p class="text-amber-400 text-2xl" aria-hidden="true">02</p>
+            <h3 class="mt-2 text-xl font-bold">Sector ferroviario</h3>
+            <p class="mt-2 text-slate-300">Componentes mecánicos para trenes e instalaciones ferroviarias.</p>
+          </article>
+          <article class="bg-slate-800 border border-slate-700 rounded-xl p-5">
+            <p class="text-amber-400 text-2xl" aria-hidden="true">03</p>
+            <h3 class="mt-2 text-xl font-bold">Sector aeronáutico</h3>
+            <p class="mt-2 text-slate-300">Piezas de precisión fabricadas siguiendo planos y tolerancias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
-    TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
+  <footer class="bg-slate-950 text-slate-400 text-sm text-center py-6">
+    TXIRBIL Mecanizados S.L. · Taller Conectado · Empresa ficticia con fines educativos
   </footer>
 </body>
 </html>
