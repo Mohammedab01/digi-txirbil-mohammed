@@ -13,13 +13,20 @@
       <a href="index.html" class="font-bold text-xl">
         TXIRBIL <span class="text-amber-400">Taller Conectado</span>
       </a>
-      <nav class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-200" aria-label="Menú principal">
+      <button id="boton-menu" type="button"
+              class="md:hidden border border-slate-600 rounded px-3 py-2 text-sm"
+              aria-controls="menu-principal" aria-expanded="false">
+        Menú
+      </button>
+      <nav id="menu-principal"
+           class="hidden md:flex flex-col md:flex-row w-full md:w-auto gap-3 md:gap-5 text-sm text-slate-200"
+           aria-label="Menú principal">
         <a href="index.html" class="text-amber-400 font-semibold" aria-current="page">Inicio</a>
-        <span class="text-slate-500">La nube</span>
-        <span class="text-slate-500">Partes</span>
-        <span class="text-slate-500">Máquina conectada</span>
-        <span class="text-slate-500">Tecnologías</span>
-        <span class="text-slate-500">Propuesta</span>
+        <a href="nube.html" class="hover:text-amber-400">La nube</a>
+        <a href="partes.html" class="hover:text-amber-400">Partes</a>
+        <a href="maquina.html" class="hover:text-amber-400">Máquina conectada</a>
+        <a href="tecnologias.html" class="hover:text-amber-400">Tecnologías</a>
+        <a href="propuesta.html" class="hover:text-amber-400">Propuesta</a>
       </nav>
     </div>
   </header>
@@ -134,5 +141,6 @@
   <footer class="bg-slate-950 text-slate-400 text-sm text-center py-6">
     TXIRBIL Mecanizados S.L. · Taller Conectado · Empresa ficticia con fines educativos
   </footer>
+  <script src="js/menu.js"></script>
 </body>
 </html>
