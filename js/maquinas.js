@@ -2,7 +2,7 @@
 const listaMaquinas = document.getElementById("lista-maquinas");
 const funcionesMaquinas = {
   "TC-01": "Gira la pieza mientras la herramienta corta su exterior o interior para fabricar ejes y piezas cilíndricas.",
-  "TC-02": "Torneo piezas cilíndricas y, gracias a sus herramientas motorizadas, también puede fresar o taladrar sin cambiar de máquina.",
+  "TC-02": "Torea piezas cilíndricas y, gracias a sus herramientas motorizadas, también puede fresar o taladrar sin cambiar de máquina.",
   "TC-03": "Mecaniza barras, especialmente piezas pequeñas o alargadas, con apoyo cercano a la zona de corte.",
   "CM-01": "Fresa y taladra piezas desde un husillo vertical, trabajando en tres ejes para crear caras, ranuras y agujeros.",
   "CM-02": "Fresa y taladra piezas desde un husillo vertical, trabajando en tres ejes para crear caras, ranuras y agujeros.",
@@ -17,9 +17,9 @@ Papa.parse("datos/maquinas.csv", {
   complete: function (resultado) {
     listaMaquinas.textContent = "";
 
+    const codigosVisibles = ["TC-01", "TC-02", "TC-03", "CM-01", "CM-02", "CM-03"];
     const maquinasCnc = resultado.data.filter(function (maquina) {
-      return maquina.nombre.toLowerCase().includes("cnc") ||
-        maquina.nombre.toLowerCase().includes("centro de mecanizado");
+      return codigosVisibles.includes(maquina.codigo);
     });
 
     maquinasCnc.forEach(function (maquina) {
