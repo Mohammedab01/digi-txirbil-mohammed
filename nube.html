@@ -23,6 +23,150 @@
   </header>
   <main class="flex-1 max-w-6xl mx-auto px-4 py-12">
     <h1 class="text-4xl font-bold">La nube en TXIRBIL</h1>
+
+    <section class="mt-8 max-w-4xl" aria-labelledby="titulo-que-es-la-nube">
+      <h2 id="titulo-que-es-la-nube" class="text-2xl font-bold">¿Qué es la nube?</h2>
+      <p class="mt-3 text-lg leading-relaxed text-slate-600">
+        La nube es una forma de guardar archivos y usar programas en ordenadores potentes
+        conectados a Internet, en vez de tenerlo todo solo en el ordenador del taller.
+        Podemos entrar desde distintos dispositivos, siempre que tengamos conexión y permiso.
+      </p>
+
+      <figure class="mt-6 rounded-lg border border-slate-300 bg-white p-5 sm:p-7">
+        <figcaption class="mb-5 font-semibold">Un camino sencillo desde el taller hasta la nube</figcaption>
+        <div class="grid gap-3 text-center sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:items-center">
+          <div class="rounded border border-slate-300 bg-slate-100 p-4">
+            <p class="font-bold">Taller</p>
+            <p class="mt-1 text-sm text-slate-600">Una persona usa una tablet o un ordenador</p>
+          </div>
+          <span class="font-bold text-amber-600" aria-hidden="true">&darr;</span>
+          <div class="rounded border border-amber-300 bg-amber-50 p-4">
+            <p class="font-bold">Internet</p>
+            <p class="mt-1 text-sm text-slate-600">Conecta el dispositivo con el servicio</p>
+          </div>
+          <span class="font-bold text-amber-600" aria-hidden="true">&darr;</span>
+          <div class="rounded border border-slate-300 bg-slate-100 p-4">
+            <p class="font-bold">Ordenadores del proveedor</p>
+            <p class="mt-1 text-sm text-slate-600">Guardan archivos o ejecutan programas y devuelven el resultado</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-slate-500">
+          Por ejemplo, un parte digital se puede rellenar en la tablet y consultar después desde la oficina.
+        </p>
+      </figure>
+    </section>
+
+    <section class="mt-12" aria-labelledby="titulo-modelos-nube">
+      <h2 id="titulo-modelos-nube" class="text-2xl font-bold">Tres modelos de servicio</h2>
+      <p class="mt-2 text-slate-600">Como si contratáramos distintas cosas para poner en marcha un taller:</p>
+      <div class="mt-5 grid gap-4 md:grid-cols-3">
+        <article class="rounded-lg border border-slate-300 bg-white p-5">
+          <h3 class="text-xl font-bold">IaaS · infraestructura</h3>
+          <p class="mt-2 text-slate-600">
+            Es como alquilar una nave vacía con electricidad: el proveedor pone los servidores
+            y TXIRBIL instala y administra lo que necesita.
+          </p>
+        </article>
+        <article class="rounded-lg border border-slate-300 bg-white p-5">
+          <h3 class="text-xl font-bold">PaaS · plataforma</h3>
+          <p class="mt-2 text-slate-600">
+            Es como recibir un taller preparado con máquinas y herramientas: en Codespaces
+            usamos un espacio de desarrollo listo para trabajar en el código de esta web.
+          </p>
+        </article>
+        <article class="rounded-lg border border-slate-300 bg-white p-5">
+          <h3 class="text-xl font-bold">SaaS · software</h3>
+          <p class="mt-2 text-slate-600">
+            Es como usar una máquina ya preparada para una operación concreta: con Google Forms
+            rellenamos partes sin instalar ni mantener el programa.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-12" aria-labelledby="titulo-servicios">
+      <h2 id="titulo-servicios" class="text-2xl font-bold">Servicios que usamos en este proyecto</h2>
+      <p class="mt-2 text-slate-600">
+        Algunos tienen una opción gratuita con límites y también ofrecen planes de pago.
+        El precio concreto depende del plan y de la cuenta; puede cambiar con el tiempo.
+      </p>
+      <div class="mt-5 overflow-x-auto rounded-lg border border-slate-300 bg-white">
+        <table class="w-full min-w-[900px] border-collapse text-left text-sm">
+          <thead class="bg-slate-200 text-slate-900">
+            <tr>
+              <th scope="col" class="p-3">Servicio</th>
+              <th scope="col" class="p-3">Para qué lo usamos</th>
+              <th scope="col" class="p-3">Modelo</th>
+              <th scope="col" class="p-3">Precio</th>
+              <th scope="col" class="p-3">¿Qué pasaría si dejara de funcionar?</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <th scope="row" class="p-3 font-semibold">GitHub</th>
+              <td class="p-3">Guardar el código y el historial de cambios de la web.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Plan gratuito; hay funciones y planes de pago.</td>
+              <td class="p-3">No podríamos consultar o actualizar el repositorio en ese momento; una copia local seguiría siendo útil.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">GitHub Pages</th>
+              <td class="p-3">Publicar esta web para verla en Internet.</td>
+              <td class="p-3">PaaS</td>
+              <td class="p-3">Incluido gratis para este uso, con límites y condiciones.</td>
+              <td class="p-3">La web publicada no estaría disponible, aunque el código seguiría guardado en GitHub.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Codespaces</th>
+              <td class="p-3">Abrir un entorno de programación desde el navegador.</td>
+              <td class="p-3">PaaS</td>
+              <td class="p-3">Cuota gratuita limitada; el uso adicional puede ser de pago.</td>
+              <td class="p-3">No podríamos programar en ese entorno; podríamos trabajar desde un ordenador preparado localmente.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Copilot</th>
+              <td class="p-3">Recibir sugerencias de ayuda mientras escribimos código.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Puede haber acceso gratuito limitado y planes de pago.</td>
+              <td class="p-3">Dejaríamos de recibir sugerencias; podríamos seguir escribiendo y revisando el código a mano.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Google Forms</th>
+              <td class="p-3">Recoger las respuestas de los partes de trabajo.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Disponible gratis con una cuenta personal; Google Workspace es de pago.</td>
+              <td class="p-3">No se podrían enviar partes nuevos; habría que usar un formulario alternativo o papel temporalmente.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Google Sheets</th>
+              <td class="p-3">Consultar y ordenar las respuestas de los partes.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Disponible gratis con una cuenta personal; Google Workspace es de pago.</td>
+              <td class="p-3">No podríamos consultar la hoja durante el fallo; conviene conservar copias de los datos importantes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-12 grid gap-8 md:grid-cols-2" aria-label="Ventajas e inconvenientes de la nube para TXIRBIL">
+      <div>
+        <h2 class="text-2xl font-bold">Ventajas para TXIRBIL</h2>
+        <ol class="mt-4 list-decimal space-y-3 pl-6 text-slate-600">
+          <li>La oficina y el taller pueden consultar la información desde distintos dispositivos y lugares.</li>
+          <li>No hace falta comprar y mantener un servidor propio para empezar.</li>
+          <li>Los archivos pueden tener historial o copias, según el servicio y cómo se configure.</li>
+        </ol>
+      </div>
+      <div>
+        <h2 class="text-2xl font-bold">Inconvenientes para TXIRBIL</h2>
+        <ol class="mt-4 list-decimal space-y-3 pl-6 text-slate-600">
+          <li>Si falla Internet, cuesta acceder a los partes y servicios en línea.</li>
+          <li>Dependemos de que cada proveedor mantenga su servicio disponible.</li>
+          <li>Los datos se guardan fuera del taller; hay que proteger los accesos y pensar cómo recuperarlos o trasladarlos.</li>
+        </ol>
+      </div>
+    </section>
   </main>
   <footer class="bg-slate-950 text-slate-400 text-sm text-center py-6">
     TXIRBIL Mecanizados S.L. · Taller Conectado · Empresa ficticia con fines educativos
