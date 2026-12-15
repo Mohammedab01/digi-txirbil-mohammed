@@ -1,5 +1,14 @@
 // Lee el CSV y muestra una tarjeta por cada máquina del taller.
 const listaMaquinas = document.getElementById("lista-maquinas");
+const funcionesMaquinas = {
+  "TC-01": "Gira la pieza mientras la herramienta corta su exterior o interior para fabricar ejes y piezas cilíndricas.",
+  "TC-02": "Torneo piezas cilíndricas y, gracias a sus herramientas motorizadas, también puede fresar o taladrar sin cambiar de máquina.",
+  "TC-03": "Mecaniza barras, especialmente piezas pequeñas o alargadas, con apoyo cercano a la zona de corte.",
+  "CM-01": "Fresa y taladra piezas desde un husillo vertical, trabajando en tres ejes para crear caras, ranuras y agujeros.",
+  "CM-02": "Fresa y taladra piezas desde un husillo vertical, trabajando en tres ejes para crear caras, ranuras y agujeros.",
+  "CM-03": "Trabaja en cinco ejes para mecanizar superficies y ángulos complejos desde distintas orientaciones, reduciendo cambios de amarre.",
+  "RE-01": "Rectifica superficies cilíndricas para ajustar el diámetro y conseguir un acabado muy preciso."
+};
 
 Papa.parse("datos/maquinas.csv", {
   download: true,
@@ -8,7 +17,12 @@ Papa.parse("datos/maquinas.csv", {
   complete: function (resultado) {
     listaMaquinas.textContent = "";
 
-    resultado.data.forEach(function (maquina) {
+    const maquinasCnc = resultado.data.filter(function (maquina) {
+      return maquina.nombre.toLowerCase().includes("cnc") ||
+        maquina.nombre.toLowerCase().includes("centro de mecanizado");
+    });
+
+    maquinasCnc.forEach(function (maquina) {
       const tarjeta = document.createElement("article");
       tarjeta.className = "bg-white border border-slate-200 rounded-lg p-5 shadow-sm";
 
@@ -24,12 +38,16 @@ Papa.parse("datos/maquinas.csv", {
       detalles.className = "mt-3 text-slate-600";
       detalles.textContent = maquina.tipo + " · Sección: " + maquina.seccion;
 
+      const funcion = document.createElement("p");
+      funcion.className = "mt-3 text-slate-700 leading-relaxed";
+      funcion.textContent = funcionesMaquinas[maquina.codigo] || "Máquina CNC para mecanizar piezas según el plano.";
+
       const antiguedad = document.createElement("p");
       antiguedad.className = "mt-2 text-sm text-slate-500";
       antiguedad.textContent = "Año de adquisición: " + maquina.anio_adquisicion +
         " · Turnos: " + maquina.turnos;
 
-      tarjeta.append(codigo, nombre, detalles, antiguedad);
+      tarjeta.append(codigo, nombre, detalles, funcion, antiguedad);
       listaMaquinas.appendChild(tarjeta);
     });
   },
