@@ -7,7 +7,8 @@ const funcionesMaquinas = {
   "CM-01": "Fresa y taladra piezas desde un husillo vertical, trabajando en tres ejes para crear caras, ranuras y agujeros.",
   "CM-02": "Fresa y taladra piezas desde un husillo vertical, trabajando en tres ejes para crear caras, ranuras y agujeros.",
   "CM-03": "Trabaja en cinco ejes para mecanizar superficies y ángulos complejos desde distintas orientaciones, reduciendo cambios de amarre.",
-  "RE-01": "Rectifica superficies cilíndricas para ajustar el diámetro y conseguir un acabado muy preciso."
+  "RE-01": "Rectifica piezas cilíndricas para ajustar su diámetro y conseguir un acabado muy preciso.",
+  "FC-01": "Fresa superficies, ranuras y agujeros de forma convencional, con el manejo directo de la máquina."
 };
 
 Papa.parse("datos/maquinas.csv", {
@@ -17,12 +18,12 @@ Papa.parse("datos/maquinas.csv", {
   complete: function (resultado) {
     listaMaquinas.textContent = "";
 
-    const codigosVisibles = ["TC-01", "TC-02", "TC-03", "CM-01", "CM-02", "CM-03"];
-    const maquinasCnc = resultado.data.filter(function (maquina) {
+    const codigosVisibles = ["TC-01", "TC-02", "TC-03", "CM-01", "CM-02", "CM-03", "RE-01", "FC-01"];
+    const maquinasTaller = resultado.data.filter(function (maquina) {
       return codigosVisibles.includes(maquina.codigo);
     });
 
-    maquinasCnc.forEach(function (maquina) {
+    maquinasTaller.forEach(function (maquina) {
       const tarjeta = document.createElement("article");
       tarjeta.className = "bg-white border border-slate-200 rounded-lg p-5 shadow-sm";
 
@@ -40,7 +41,7 @@ Papa.parse("datos/maquinas.csv", {
 
       const funcion = document.createElement("p");
       funcion.className = "mt-3 text-slate-700 leading-relaxed";
-      funcion.textContent = funcionesMaquinas[maquina.codigo] || "Máquina CNC para mecanizar piezas según el plano.";
+      funcion.textContent = funcionesMaquinas[maquina.codigo] || "Máquina para mecanizar piezas según el plano.";
 
       const antiguedad = document.createElement("p");
       antiguedad.className = "mt-2 text-sm text-slate-500";
